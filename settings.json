@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Hunger SMP",
+    "username": "lol",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "hungersmp.mcsh.io",
+    "ip": "delhi-736990.indernos.in",
     "port": 25565,
     "version": "1.20.1",
     "try-creative": false
@@ -27,7 +27,7 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
+      "enabled": false,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
